@@ -349,4 +349,3 @@ Real Estate Data \& BI Analyst  Power BI  SQL  Python
 
 
 [LinkedIn](https://www.linkedin.com/in/sayed-taushin/) · [GitHub](https://github.com/Taushin-sys)
-
