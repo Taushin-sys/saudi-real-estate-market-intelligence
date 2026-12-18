@@ -5,6 +5,25 @@
 A data analytics and business intelligence project analysing Saudi Arabia's real estate price index using Python, MySQL and Power BI.
 
 
+\## Executive Summary
+
+This project analyses Saudi Arabia’s Real Estate Price Index (REPI) using publicly available GASTAT data, with Python, MySQL and Power BI.
+
+Key Findings – Q2 2026
+
+1. Riyadh recorded the highest regional index at 115.98, while Al Baha recorded the lowest at 77.91, highlighting differences in regional property-market performance.
+2. Saudi Arabia’s overall real estate price index reached 106.34, increasing by 3.00% quarter-on-quarter and 1.30% year-on-year.
+3. Property segments showed different performance patterns. Agricultural and agricultural land recorded the strongest year-on-year growth at 11.30%, while villas recorded a decline of 9.70%.
+
+What This Means for Real Estate Stakeholders
+
+* Developers: Regional and property-type differences can help inform market research and development planning.
+* Investors: Comparing property segments and regional trends can support further investment research.
+* Business analysts: Tracking quarterly and annual movements helps identify changing market patterns and areas requiring closer attention.
+
+Note: The Real Estate Price Index measures price movements, not absolute property values, rental yields or investment returns.
+
+
 
 \## Project Overview
 
