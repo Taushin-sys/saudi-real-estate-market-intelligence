@@ -30,7 +30,7 @@ The analysis covers quarterly and annual data from 2021 to Q2 2026, with a focus
 
 
 
-!\[Saudi Arabia Real Estate Market Intelligence Dashboard](05\_PowerBISaudi\_Real\_Estate\_Market\_Intelligence.png)
+![Saudi Arabia Real Estate Market Intelligence Dashboard](05_PowerBI/Saudi_Real_Estate_Market_Intelligence.png)
 
 
 
@@ -348,5 +348,5 @@ Real Estate Data \& BI Analyst  Power BI  SQL  Python
 
 
 
-\[LinkedIn](httpswww.linkedin.cominsayed-taushin) · \[GitHub](httpsgithub.comTaushin-sys)
+[LinkedIn](https://www.linkedin.com/in/sayed-taushin/) · [GitHub](https://github.com/Taushin-sys)
 
